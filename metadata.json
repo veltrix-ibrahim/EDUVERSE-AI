@@ -1,0 +1,6 @@
+{
+  "name": "EDUVERSE AI",
+  "description": "Your Entire Educational World, In One Place. Built by VELTRIX-AETHER.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
